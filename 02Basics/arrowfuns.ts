@@ -1,0 +1,1 @@
+let loginUser = (name:string,email:string,isPaid:boolean=false) => {}
